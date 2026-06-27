@@ -1,1 +1,2 @@
-a= hanieesh
+num = "67"
+print(num)
